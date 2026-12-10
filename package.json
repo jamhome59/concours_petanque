@@ -1,0 +1,39 @@
+{
+  "name": "petanque-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestion de concours de pétanque en réseau local (DSF v1.0 / DAT v1.0)",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "prisma generate && next build",
+    "start": "node server.mjs",
+    "db:push": "prisma db push --skip-generate",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/outfit": "^5.3.1",
+    "@prisma/client": "^6.19.3",
+    "@react-pdf/renderer": "^4.9.2",
+    "lucide-react": "^0.460.0",
+    "next": "^15.5.29",
+    "papaparse": "^5.7.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/papaparse": "^5.5.2",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "prisma": "^6.19.3",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
